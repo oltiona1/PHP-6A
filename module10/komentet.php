@@ -15,7 +15,8 @@ Nar
 Ne file connection duhet me kane veq lidhja me database, largoje formen prej atyhit,
 forma duhet me qene veq ne file index.
 Ne file index rreshti 34 duhet me ndrru pjesen action add.php, duhet me bo index.php.
-Ne file dashboard ne foreach duhet me qene $users as $user, ndroje njehere te rreshti 25 e bon $users edhe tani edhe te rreshti 39.
+Ne file dashboard ne foreach duhet me qene $users as $us
+er, ndroje njehere te rreshti 25 e bon $users edhe tani edhe te rreshti 39.
 
 Bleron
 Ne database kolone e ke username e jo email, edhe password e ke int.

@@ -3,7 +3,7 @@
 include_once ('connection.php');
 
 $id=$_GET['id'];
-$sql="select * from user where id=:id";
+$sql="select * from users where id=:id";
 $sqlQuery=$conn->prepare($sql);
 $sqlQuery->bindParam(':id',$id);
 $sqlQuery->execute();
