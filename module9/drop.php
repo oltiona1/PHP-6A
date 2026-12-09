@@ -14,3 +14,4 @@ echo "column created";
 }catch(Exception $e){
     echo "column not created";
 }
+
