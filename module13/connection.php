@@ -1,6 +1,6 @@
 <?php
 
-
+session_start();
 
 $host="localhost";
 $dbname="digital2";
