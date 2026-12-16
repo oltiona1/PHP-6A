@@ -28,14 +28,53 @@ $users=$getUsers->fetchAll();
     <div class="row">
         <div class="col-md-2 bg-light">
 
-        <ul class="nav flex-column">
-            <li>
-                <a href="dashboard.php" class="nav-link">Dashboard</a>
-            </li>
+            <ul class="nav flex-column">
+                <li>
+                    <a href="dashboard.php" class="nav-link">Dashboard</a>
+                </li>
+                <li>
+                    <a href="index.php" class="nav-link">ADD User</a>
+                </li>
 
-        </ul>
+            </ul>
         </div>
 
+
+        <div class="col-md-10 p-3">
+            
+            <h2>Users</h2>
+
+            <table>
+
+                <tr>
+                    <th>ID</th>
+                    <th>Username</th>
+                    <th>password</th>
+
+                </tr>
+
+                <?php foreach($users as $user){?>
+
+                    <tr>
+                    <td> <?php $user['id']; ?> </td>
+                    <td><?php $user['username'];?> </td>
+                    <td>
+                        <a href="edit.php?id=<?php echo $user['id'];?>  class="btn btn-primary">Update </a>
+                    echo "<td><a href='delete.php?id=" . $user['id'] ."'onclick='return confirm(\"delete this user ?\")'>Delete</a></td>"; 
+
+                echo "</tr>";
+                }
+
+                ?>
+            </table>
+
+            <br>
+            <a href="index.php">Add User</a>
+
+
+
+
+        </div>
 
     </div>
 
@@ -45,39 +84,6 @@ $users=$getUsers->fetchAll();
 
 
 </div>
-
-<h2>Users</h2>
-
-<table>
-
-    <tr>
-        <th>ID</th>
-        <th>Username</th>
-        <th>password</th>
-
-    </tr>
-
-    <?php
-    foreach($users as $user){
-        echo "<tr>";
-        echo "<td>" . $user['id'] . "</td>";
-        echo "<td>" . $user['username'] . "</td>";
-        echo "<td>" . $user['password'] . "</td>";
-        echo "<td><a href='edit.php?id=" . $user['id'] . "'>Edit</a> ";
-        echo "<td><a href='delete.php?id=" . $user['id'] ."'onclick='return confirm(\"delete this user ?\")'>Delete</a></td>"; 
-
-       echo "</tr>";
-    }
-
-    ?>
-</table>
-
-<br>
-<a href="index.php">Add User</a>
-
-
-
-
 
 
 </body>
