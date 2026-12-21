@@ -19,7 +19,7 @@ $users=$getUsers->fetchAll();
 <?php include('header.php');?>
 
 <nav class="navbar navbar-dark bg-dark p-3">
-    <a href="dashboard.php" class="navbar-brand">Welcome, <?php $_SESSION['username']; ?></a>
+    <a href="dashboard.php" class="navbar-brand">Welcome, <?php echo $_SESSION['username']; ?></a>
     <a href="logout.php" class="text-white">LOGOUT</a>
 
 </nav>
@@ -56,8 +56,8 @@ $users=$getUsers->fetchAll();
                 <?php foreach($users as $user){?>
 
                     <tr>
-                        <td> <?php $user['id']; ?> </td>
-                        <td><?php $user['username'];?> </td>
+                        <td> <?php echo $user['id']; ?> </td>
+                        <td><?php echo $user['username'];?> </td>
                         <td>
                             <a class="btn btn-primary"  href="edit.php?id=<?php echo $user['id'];?>">Update </a>
                             <a class="btn btn-danger" href="delete.php?id=<?php echo $user['id'];?> "onclick="return confirm('delete this user ?')">Delete</a>; 
