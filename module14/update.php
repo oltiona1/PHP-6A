@@ -3,6 +3,12 @@
 
 include_once ('connection.php');
 
+if(!isset($_SESSION['username'])){
+    header('Location:login.php');
+    exit;
+}
+
+
 if(isset($_POST['update'])){
     $id=$_POST['id'];
     $username=$_POST['username'];

@@ -91,6 +91,35 @@ Feedback - Tuana
    "password" eshte shkru gabim (pasawword).
 8. update.php, rreshti 10
    Duhet me qene "update users", jo "update user".
-*/
+
+   
+      Feedback - Bleroni
+
+1. connection.php
+   Lidhja me database nuk eshte. File connection.php mungon fare.
+   Krijoje dhe include-oje me te njejtin emer edhe te register.php edhe te loginLogic.php.
+2. login.php, rreshti 6
+   Pjesa e action nuk eshte e plotesuar. Duhet me qene:
+   <form action="loginLogic.php" method="post" class="w-25">
+3. login.php, rreshti 11 dhe 14
+   Duhet me qene name="username" dhe name="password".
+4. signup.php, rreshti 14
+   Duhet me qene name="password", e ke shkru "assword".
+5. signup.php dhe login.php
+   Te butoni mungon name="submit".
+6. header.php
+   Largoje </body> dhe </html>, ato mbyllen ne footer.php.
+7. loginLogic.php, rreshti 3
+   Ka gabim drejtshkrimor te emri i file-it (comecction.php).
+8. Database
+   Kolona password qenka int, duhet me qene varchar. Ekzekuto ne SQL:
+   ALTER TABLE users MODIFY password VARCHAR(255) NOT NULL;
+   DELETE FROM users;
+9. dashboard.php
+   File-i mungon. Nese bon login, s'ka ku me te dergu linku.
+
+
+
+   */
 
 ?>

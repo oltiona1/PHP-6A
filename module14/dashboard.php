@@ -56,35 +56,25 @@ $users=$getUsers->fetchAll();
                 <?php foreach($users as $user){?>
 
                     <tr>
-                    <td> <?php $user['id']; ?> </td>
-                    <td><?php $user['username'];?> </td>
-                    <td>
-                        <a href="edit.php?id=<?php echo $user['id'];?>  class="btn btn-primary">Update </a>
-                    echo "<td><a href='delete.php?id=" . $user['id'] ."'onclick='return confirm(\"delete this user ?\")'>Delete</a></td>"; 
+                        <td> <?php $user['id']; ?> </td>
+                        <td><?php $user['username'];?> </td>
+                        <td>
+                            <a class="btn btn-primary"  href="edit.php?id=<?php echo $user['id'];?>">Update </a>
+                            <a class="btn btn-danger" href="delete.php?id=<?php echo $user['id'];?> "onclick="return confirm('delete this user ?')">Delete</a>; 
+                        </td> 
+                    </tr>
+                <?php } ?>
 
-                echo "</tr>";
-                }
-
-                ?>
             </table>
 
             <br>
             <a href="index.php">Add User</a>
 
 
-
-
         </div>
 
     </div>
 
-
-
-
-
-
 </div>
 
-
-</body>
-</html>
+<?php include('header.php');?>

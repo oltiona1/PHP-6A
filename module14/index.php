@@ -3,6 +3,13 @@
 
 include_once ('connection.php');
 
+if(!isset($_SESSION['username'])){
+    header('Location:login.php');
+    exit;
+}
+
+
+
 if(isset($_POST['submit'])){
     $username=$_POST['username'];
     $password=$_POST['password'];

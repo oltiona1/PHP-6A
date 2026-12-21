@@ -1,6 +1,10 @@
 <?php
 
 include_once ('connection.php');
+if(!isset($_SESSION['username'])){
+    header('Location:login.php');
+    exit;
+}
 
 $id=$_GET['id'];
 $sql="select * from users where id=:id";
