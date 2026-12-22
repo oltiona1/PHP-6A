@@ -49,7 +49,7 @@ $users=$getUsers->fetchAll();
                 <tr>
                     <th>ID</th>
                     <th>Username</th>
-                    <th>password</th>
+                  
 
                 </tr>
 
@@ -60,7 +60,7 @@ $users=$getUsers->fetchAll();
                         <td><?php echo $user['username'];?> </td>
                         <td>
                             <a class="btn btn-primary"  href="edit.php?id=<?php echo $user['id'];?>">Update </a>
-                            <a class="btn btn-danger" href="delete.php?id=<?php echo $user['id'];?> "onclick="return confirm('delete this user ?')">Delete</a>; 
+                            <a class="btn btn-danger" href="delete.php?id=<?php echo $user['id'];?> "onclick="return confirm('delete this user ?')">Delete</a>
                         </td> 
                     </tr>
                 <?php } ?>
